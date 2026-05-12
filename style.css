@@ -1,0 +1,9 @@
+h1{
+    color: deeppink;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h2{
+    color: olive;
+}
+body{background-color: rgb(227, 181, 164);}
+img{object-fit: cover;}
