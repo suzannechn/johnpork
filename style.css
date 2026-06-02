@@ -1,9 +1,88 @@
-h1{
-    color: deeppink;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
-h2{
-    color: olive;
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #ffd89b, #19547b);
+    min-height:100vh;
+    color:white;
 }
-body{background-color: rgb(227, 181, 164);}
-img{object-fit: cover;}
+
+header{
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+main{
+    width:80%;
+    max-width:1000px;
+    margin:auto;
+}
+
+.presentation{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding:30px;
+    border-radius:20px;
+    margin-bottom:40px;
+}
+
+.presentation h2{
+    margin-bottom:15px;
+}
+
+.presentation p{
+    line-height:1.8;
+}
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-bottom:40px;
+}
+
+.gallery img{
+    width:350px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.youtube{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.youtube a{
+    display:inline-block;
+    text-decoration:none;
+    background:#ff0000;
+    color:white;
+    padding:15px 30px;
+    border-radius:50px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.youtube a:hover{
+    background:#cc0000;
+    transform:translateY(-3px);
+}
